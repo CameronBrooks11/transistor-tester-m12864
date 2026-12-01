@@ -7,3 +7,8 @@ transistors, diodes, resistors, capacitors, and inductors on a little LCD.
 - **[Case](case/README.md)** — 3D-printable enclosure (OpenSCAD).
 
 ![Schematic](images/schematic.png)
+
+## Licence
+
+[MIT](LICENSE), except [`case/`](case/), which is Egil Kvaleberg's design under
+[CC BY 4.0](case/LICENSE).
